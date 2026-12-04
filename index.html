@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alondra Peralta — Portfolio</title>
+  <meta name="description" content="Portfolio de Alondra Peralta — Técnica en Programación y desarrolladora web. Proyectos, formación y contacto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="manchas" aria-hidden="true">
+    <span class="m m1"></span><span class="m m2"></span><span class="m m3"></span>
+    <span class="m m4"></span><span class="m m5"></span>
+  </div>
+
+  <nav class="topbar">
+    <button class="logo logo-btn" onclick="irAlInicio()" aria-label="Ir al inicio">AP<span class="logo-punto">·</span></button>
+    <div class="nav-dots" id="navDots"></div>
+  </nav>
+
+  <button class="flecha-lateral flecha-izq" id="btnPrev" aria-label="Anterior">←</button>
+  <button class="flecha-lateral flecha-der" id="btnNext" aria-label="Siguiente">→</button>
+
+  <div class="cnt">
+    <span class="cnt-nums"><span id="cAct">01</span><span class="cnt-sl">/</span><span id="cTot">06</span></span>
+  </div>
+
+  <div class="vp">
+    <div class="track" id="track">
+
+      <!-- 01 HERO -->
+      <section class="slide s1">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="hb hb1"></span>
+          <span class="hb hb2"></span>
+          <span class="hb hb3"></span>
+          <span class="hb hb4"></span>
+        </div>
+
+        <div class="hero-layout">
+          <div class="hero-izq hero-glass">
+            <p class="micro">portfolio · desarrollo web · 2026</p>
+            <h1 class="h-nombre">
+              <span class="hn-1">Alondra</span>
+              <span class="hn-2">Peralta</span>
+            </h1>
+            <p class="hero-rol">Técnica en Programación<br>Desarrolladora Web</p>
+            <p class="hero-tagline">Diseño con intención, programo con criterio.</p>
+            <div class="hero-btns">
+              <button class="btn btn-primary" id="btnProyectos">ver proyectos ↓</button>
+              <a href="img/CV.png" class="btn btn-borde" download="CV_AlondraPeralta.png">descargar CV</a>
+            </div>
+            <div class="hero-tech" aria-label="Tecnologías que uso">
+              <span class="hero-pill">HTML</span>
+              <span class="hero-pill">CSS</span>
+              <span class="hero-pill">JavaScript</span>
+              <span class="hero-pill">PHP</span>
+              <span class="hero-pill">MySQL</span>
+              <span class="hero-pill">C++</span>
+            </div>
+          </div>
+          <div class="hero-centro">
+            <div class="foto-wrap">
+              <div class="foto-blob" aria-hidden="true"></div>
+              <div class="foto-circle">
+                <img src="img/foto.jpeg" alt="Foto de perfil">
+              </div>
+              <span class="foto-badge"><span class="fb-dot"></span>disponible para trabajar</span>
+              <span class="float-tag ft1">Frontend</span>
+              <span class="float-tag ft2">PHP · MySQL</span>
+              <span class="float-tag ft3">UI / UX</span>
+            </div>
+          </div>
+          <div class="hero-der">
+            <div class="stat-bloque"><span class="sb-n">2+</span><span class="sb-l">años<br>programando</span></div>
+            <div class="stat-bloque"><span class="sb-n">09</span><span class="sb-l">proyectos<br>realizados</span></div>
+            <div class="stat-bloque"><span class="sb-n">7°</span><span class="sb-l">año en<br>curso</span></div>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">01</span>
+        <footer class="slide-footer slide-footer-escuela">
+          <div class="footer-escuela">
+            <div class="footer-logo-escuela">
+              <img src="img/Logo.jpg" alt="Logo E.E.S.T. N°5" class="footer-logo-img"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="footer-logo-txt">
+                <span class="footer-escuela-sigla">E.E.S.T.</span>
+                <span class="footer-escuela-num">N°5</span>
+              </div>
+            </div>
+            <span class="footer-escuela-nombre">Escuela de Educación Secundaria Técnica N°5 — Berazategui</span>
+          </div>
+          <div class="footer-escuela-btns">
+            <a href="https://www.google.com/maps/place/Escuela+de+Educaci%C3%B3n+Secundaria+T%C3%A9cnica+(E.E.S.T.)+N%C2%BA5/@-34.7938705,-58.2315838,13z/data=!4m10!1m2!2m1!1sEEST+N5+Berazategui!3m6!1s0x95a3298bdd7b6e03:0x9b23e70f725df856!8m2!3d-34.7886197!4d-58.1874967!15sChNFRVNUIE41IEJlcmF6YXRlZ3VpWhUiE2Vlc3QgbjUgYmVyYXphdGVndWmSARB0ZWNobmljYWxfc2Nob29smgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVE1Tm5WVFdGWjNFQUXgAQD6AQUI4QQQNg!16s%2Fg%2F11h0_hf53k?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="footer-btn">⌖ Ubicación</a>
+            <a href="https://www.instagram.com/tecnica_n5_berazategui/" target="_blank" class="footer-btn">◎ Instagram</a>
+            <a href="https://wa.me/5491166588088" target="_blank" class="footer-btn">✆ WhatsApp</a>
+            <a href="https://facebook.com/eest5berazategui" target="_blank" class="footer-btn">f Facebook</a>
+          </div>
+        </footer>
+      </section>
+
+      <!-- 02 SOBRE MÍ -->
+      <section class="slide s3">
+        <div class="slide-wrap">
+          <div class="slide-etiq"><span class="e-num">02</span><span class="e-txt">sobre mí</span></div>
+          <div class="slide-cuerpo">
+            <p class="micro reveal">trayectoria</p>
+            <h2 class="sh2 reveal">Sobre <em>mí</em></h2>
+            <div class="dos-col reveal">
+              <div>
+                <p class="parr">Soy <strong>Alondra Peralta</strong>, estudiante de 7° año del Técnico en Programación en la E.E.S.T. N°5 — Berazategui.</p>
+                <p class="parr">Me considero una persona que disfruta crear proyectos donde se combinan la creatividad y la tecnología. En un entorno laboral, busco aportar lo mejor de mis ideas y conocimientos, adaptándome a lo que necesite el proyecto y respetando siempre las indicaciones del cliente o del equipo.</p>
+                <div class="tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">PHP</span>
+                  <span class="tag">JavaScript</span><span class="tag">MySQL</span>
+                </div>
+              </div>
+              <aside class="dos-col-aside">
+                <p class="parr-quote">“Me gusta que cada detalle tenga una razón de ser.”</p>
+                <h4>estado actual</h4>
+                <div class="fr"><span class="fk">disponibilidad</span><span class="fv"><span class="verde"></span>abierta</span></div>
+                <div class="fr" style="margin-top:9px"><span class="fk">buscando</span><span class="fv">pasantía · freelance</span></div>
+                <div class="fr" style="margin-top:9px"><span class="fk">ubicación</span><span class="fv">Berazategui, BA</span></div>
+                <h4>lo que me define</h4>
+                <ul class="fc-list">
+                  <li>Aprendizaje rápido</li><li>Creatividad</li>
+                  <li>Trabajo en equipo</li><li>Organización</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">02</span>
+        <footer class="slide-footer"><span class="footer-copy">© 2026 Alondra Peralta · Portfolio</span></footer>
+      </section>
+
+      <!-- 03 FORMACIÓN -->
+      <section class="slide s4">
+        <div class="slide-wrap">
+          <div class="slide-etiq"><span class="e-num">03</span><span class="e-txt">educación</span></div>
+          <div class="slide-cuerpo">
+            <p class="micro reveal">formación académica</p>
+            <h2 class="sh2 reveal"><em>Mi</em> recorrido escolar</h2>
+            <div class="form-cards-grid reveal">
+              <div class="form-card">
+                <div class="fc-top">
+                  <div><p class="fc-inst">E.E.P.A. N°5 — Florencio Varela</p><p class="fc-carrera">Escuela Agraria N°1</p></div>
+                  <div class="fc-badge-col"><span class="fc-7">1°-5°</span><span class="badge-lila">Completo</span></div>
+                </div>
+                <ul class="fc-list"><li>Años: 1° a 7° grado · 2014–2018</li></ul>
+              </div>
+              <div class="form-card">
+                <div class="fc-top">
+                  <div><p class="fc-inst">Escuela Primaria N°38 — Ranelagh</p><p class="fc-carrera">Común</p></div>
+                  <div class="fc-badge-col"><span class="fc-7">6°3</span><span class="badge-lila">Completo</span></div>
+                </div>
+                <ul class="fc-list"><li>Año: 6° · 2019</li></ul>
+              </div>
+              <div class="form-card form-card-dest">
+                <div class="fc-top">
+                  <div><p class="fc-inst">E.E.S.T. N°5 — Berazategui</p><p class="fc-carrera">Técnico en Programación</p></div>
+                  <div class="fc-badge-col"><span class="fc-7">7°2</span><span class="badge-lila">en curso</span></div>
+                </div>
+                <ul class="fc-list">
+                  <li>Último año — Egreso estimado 2026</li>
+                  <li>Materias: Programación · Sitios Web Dinámicos · Organización y Métodos · Prácticas Profesionalizantes</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">03</span>
+        <footer class="slide-footer"><span class="footer-copy">© 2026 Alondra Peralta · Portfolio</span></footer>
+      </section>
+
+      <!-- 04 SKILLS -->
+      <section class="slide s5" id="slide-skills">
+        <div class="slide-wrap">
+          <div class="slide-etiq"><span class="e-num">04</span><span class="e-txt">habilidades</span></div>
+          <div class="slide-cuerpo">
+            <p class="micro reveal">lo que sé hacer</p>
+            <h2 class="sh2 reveal">Skills <em>técnicas</em> &amp; <em>personales</em></h2>
+            <div class="sk-grid reveal">
+              <div class="sk-col">
+                <p class="sk-cat">técnicas</p>
+                <ul class="sk-list">
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">HTML / CSS</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="92"></div></div>
+                  </li>
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">JavaScript</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="88"></div></div>
+                  </li>
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">PHP</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="86"></div></div>
+                  </li>
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">MySQL</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="82"></div></div>
+                  </li>
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">C++</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="85"></div></div>
+                  </li>
+                  <li class="sk-fila">
+                    <div class="sk-fila-top"><span class="sk-nm">Arduino / ESP32</span><span class="sk-lv lv-a">Avanzado</span></div>
+                    <div class="sk-track"><div class="sk-bar" data-valor="84"></div></div>
+                  </li>
+                </ul>
+                <p class="sk-cat" style="margin-top:18px">herramientas</p>
+                <div class="tags" style="margin-top:10px">
+                  <span class="tag">GitHub</span><span class="tag">VS Code</span>
+                  <span class="tag">Netlify</span><span class="tag">Trello</span>
+                  <span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">Laravel</span><span class="tag">App Inventor</span>
+                </div>
+              </div>
+              <div class="sk-col">
+                <p class="sk-cat">personales</p>
+                <ul class="sk-personal">
+                  <li class="skp"><span class="skp-ico"></span><div><span class="skp-nm">Organización</span><span class="skp-d">Gestión del tiempo y las prioridades</span></div></li>
+                  <li class="skp"><span class="skp-ico"></span><div><span class="skp-nm">Trabajo en equipo</span><span class="skp-d">Colaboro bien y escucho activamente</span></div></li>
+                  <li class="skp"><span class="skp-ico"></span><div><span class="skp-nm">Creatividad</span><span class="skp-d">Busco soluciones originales a cada problema</span></div></li>
+                  <li class="skp"><span class="skp-ico"></span><div><span class="skp-nm">Atención al detalle</span><span class="skp-d">Me importa que quede bien, no solo que funcione</span></div></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tech-marquee reveal" aria-hidden="true">
+              <div class="tm-track">
+                <div class="tm-group">
+                  <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i>
+                  <span>PHP</span><i>✦</i><span>MySQL</span><i>✦</i><span>Git</span><i>✦</i>
+                  <span>GitHub</span><i>✦</i><span>VS Code</span><i>✦</i><span>UI / UX</span><i>✦</i>
+                </div>
+                <div class="tm-group">
+                  <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i>
+                  <span>PHP</span><i>✦</i><span>MySQL</span><i>✦</i><span>Git</span><i>✦</i>
+                  <span>GitHub</span><i>✦</i><span>VS Code</span><i>✦</i><span>UI / UX</span><i>✦</i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">04</span>
+        <footer class="slide-footer"><span class="footer-copy">© 2026 Alondra Peralta · Portfolio</span></footer>
+      </section>
+
+      <!-- 05 PROYECTOS -->
+      <section class="slide s6" id="slide-proyectos">
+        <div class="slide-wrap">
+          <div class="slide-etiq"><span class="e-num">05</span><span class="e-txt">proyectos</span></div>
+          <div class="slide-cuerpo">
+            <p class="micro reveal">selección de trabajos</p>
+            <h2 class="sh2 reveal"><em>Proyectos</em></h2>
+            <p class="proy-ayuda">Todos mis proyectos · Deslizá hacia abajo para verlos</p>
+            <div class="proy-wrap reveal">
+              <div class="proy-track" id="proyTrack">
+                <!-- 01 · SkyClick -->
+                <article class="pcard">
+                  <div class="pimg pimg-lex pimg-viajes">
+                    <img src="img/SkyClick.png" alt="Home de SkyClick, agencia de viajes con buscador de vuelos, hoteles y paquetes">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">SkyClick — Sistema de viajes</h3>
+                    <p class="p-ds">Agencia de viajes online: buscador de vuelos, hoteles y paquetes, login de usuarios, catálogo con filtros, carrito, checkout y panel de administración. Datos en Firebase.</p>
+                    <div class="chips">
+                      <span class="chip">Sistema web</span><span class="chip">Firebase</span><span class="chip">E-commerce</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://alonesteservian-cell.github.io/SkyClick1/" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://github.com/alonesteservian-cell/SkyClick1" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 02 · LexPanel -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy">
+                    <img src="img/LexPanel.png" alt="Dashboard de LexPanel con casos activos, turnos, pagos pendientes, agenda y clientes">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">LexPanel — Gestión jurídica</h3>
+                    <p class="p-ds">Sistema web para un estudio jurídico: panel con casos activos, turnos del día, casos resueltos y pagos pendientes. Incluye agenda, clientes, documentos, reportes y gestión de usuarios con acceso por rol.</p>
+                    <div class="chips">
+                      <span class="chip">Sistema web</span><span class="chip">Dashboard</span><span class="chip">Roles</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://lexpanel.onrender.com/" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://github.com/gugusli/sistema-abogados" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 03 · Plataforma de cursos -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy">
+                    <img src="img/PlataformaCursos.png" alt="Home de la plataforma de cursos con catálogo de Filosofía, Literatura, Poesía y Escritura">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">Plataforma de cursos</h3>
+                    <p class="p-ds">Plataforma de aprendizaje online con creación de cuenta e ingreso, catálogo de cursos por áreas (Humanidades, Filosofía, Literatura, Poesía y Escritura), clases a tu ritmo, devoluciones sobre las prácticas y seguimiento del avance desde el aula.</p>
+                    <div class="chips">
+                      <span class="chip">Laravel</span><span class="chip">E-learning</span><span class="chip">Login</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://plataforma-cursos-laravel.onrender.com/" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://github.com/gugusli/plataforma-cursos-laravel" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 04 · Seguimiento de pedidos -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy">
+                    <img src="img/SeguimientoPedidos.png" alt="Panel de seguimiento de pedidos con estados pendientes, en camino, confirmados y entregados">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">Seguimiento de pedidos</h3>
+                    <p class="p-ds">Aplicación para gestionar pedidos por estado: pendientes, en camino, confirmados y entregados. Cada cliente ve sus pedidos, puede crear uno nuevo y cerrar sesión desde su panel.</p>
+                    <div class="chips">
+                      <span class="chip">Sistema web</span><span class="chip">Pedidos</span><span class="chip">Estados</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://seguimiento-pedidos-ih68.onrender.com/login.php" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://github.com/gugusli/sistema-pedidos" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 03 · Mi Lista de Series -->
+                <article class="pcard">
+                  <div class="pimg pimg-lex pimg-series">
+                    <img src="img/ListaSeries.png" alt="Captura original de Mi Lista de Series con las tarjetas para reseñar y editar series">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">Checklist 2026 — Mi Lista de Series</h3>
+                    <p class="p-ds">Checklist de reseñas con título, sinopsis y opinión. Incluye login y tarjetas para editar o eliminar cada entrada. Proyecto en grupo con Diego.</p>
+                    <div class="chips">
+                      <span class="chip">Checklist</span><span class="chip">Reseñas</span><span class="chip">Login</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://alonesteservian-cell.github.io/Checklist-2026/login.html" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://github.com/alonesteservian-cell/Checklist-2026" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 04 · Biblioteca Virtual -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy">
+                    <img src="img/BibliotecaVirtual.png" alt="Home de la Biblioteca Virtual EEST N°5 con buscador de libros y categorías">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">Biblioteca Virtual — EEST N°5</h3>
+                    <p class="p-ds">Biblioteca escolar digital: inventario de libros, búsqueda por legajo, préstamos con fecha de devolución y recordatorios automáticos para los alumnos.</p>
+                    <div class="chips">
+                      <span class="chip">Biblioteca</span><span class="chip">Préstamos</span><span class="chip">Recordatorios</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://gonzalezalan-23.github.io/Biblioteca-Virtual/" class="p-link" target="_blank" rel="noopener">Ver página ↗</a>
+                      <a href="https://gonzalezalan-23.github.io/Biblioteca-Virtual/admin" class="p-link p-link-sec" target="_blank" rel="noopener">Abrir como admin ↗</a>
+                      <a href="https://github.com/gonzalezalan-23/Biblioteca-Virtual" class="p-link p-link-sec" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 05 · SAT -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy">
+                    <img src="img/SAT.jpg" alt="Proyecto SAT: panel de alarmas, historial de activación y hardware con ESP32 para emergencias en talleres">
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">SAT — Alertas para talleres</h3>
+                    <p class="p-ds">Sistema de emergencia para los talleres de la escuela: sensores de electricidad y fuego, avisos por Wi-Fi con ESP32 y Arduino UNO, panel de alarmas e historial de activaciones. Proyecto en grupo con Guadalupe Arrieta y Selena Ruiz Díaz.</p>
+                    <div class="chips">
+                      <span class="chip">ESP32</span><span class="chip">Arduino UNO</span><span class="chip">IoT</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="img/SAAT_Presentacion_BlancoRojo.pptx" class="p-link" download="Presentacion_SAT.pptx">Descargar presentación ↓</a>
+                      <a href="img/Informe_Electronica_SAT.docx" class="p-link p-link-sec" download="Informe_Electronica_SAT.docx">Ver documentación ↓</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 06 · ROBI — alfabetización interactiva -->
+                <article class="pcard">
+                  <div class="pimg pimg-proy pimg-robi">
+                    <div class="robi-imgs">
+                      <img src="img/ROBI_Interfaz.png" alt="Interfaz de ROBI para que los niños interactúen con el bot y aprendan alfabetización">
+                      <img src="img/Robot_Ojos.jpg" alt="Robot ROBI físico construido para acompañar las actividades de alfabetización">
+                    </div>
+                  </div>
+                  <div class="pdata">
+                    <span class="p-yr">2026</span>
+                    <h3 class="p-nm">ROBI — Alfabetización interactiva</h3>
+                    <p class="p-ds">Interfaz para que los niños interactúen con ROBI y aprendan alfabetización. El robot físico, programado con Arduino Nano y C++, acompaña la experiencia moviendo sus ojos.</p>
+                    <div class="chips">
+                      <span class="chip">Arduino Nano</span><span class="chip">C++</span><span class="chip">Alfabetización</span>
+                    </div>
+                    <div class="p-btns">
+                      <a href="https://robi-educativo.onrender.com" class="p-link" target="_blank" rel="noopener">Ver interfaz ↗</a>
+                      <a href="https://robi-educativo.onrender.com/docente" class="p-link p-link-sec" target="_blank" rel="noopener">Acceso docente ↗</a>
+                      <a href="img/ROBI_Diagrama_Conexion.png" class="p-link p-link-sec" target="_blank" rel="noopener">Ver diagrama de conexión ↗</a>
+                      <a href="img/Manual_Robi.docx" class="p-link p-link-sec" download="Manual_de_usuario_ROBI.docx">Manual de usuario ↓</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="pnav" aria-label="Navegación de proyectos">
+                <button class="pnav-btn pnav-prev" id="proyPrev" aria-label="Proyecto anterior"><span>←</span><span class="pnav-text">Anterior</span></button>
+                <div class="pdots" id="proyDots"></div>
+                <span class="proy-counter" id="proyCounter" aria-live="polite">Proyecto 1 de 8</span>
+                <button class="pnav-btn pnav-next" id="proyNext" aria-label="Proyecto siguiente"><span class="pnav-text">Siguiente</span><span>→</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">05</span>
+        <footer class="slide-footer"><span class="footer-copy">© 2026 Alondra Peralta · Portfolio</span></footer>
+      </section>
+
+      <!-- 06 CONTACTO -->
+      <section class="slide s7">
+        <div class="slide-wrap">
+          <div class="slide-etiq"><span class="e-num">06</span><span class="e-txt">contacto</span></div>
+          <div class="slide-cuerpo">
+            <p class="micro reveal">contacto directo</p>
+            <h2 class="sh2 sh2-contact reveal">¿Hablamos?<br><em>Estoy acá.</em></h2>
+            <div class="contacto-panel reveal">
+              <div class="c-lista">
+              <a href="mailto:alonesteservian@gmail.com" class="c-item">
+                <span class="c-ico">✉</span><div><span class="c-lbl">Email</span><span class="c-val">alonesteservian@gmail.com</span></div>
+              </a>
+              <a href="https://wa.me/5491166588088" target="_blank" class="c-item">
+                <span class="c-ico">✆</span><div><span class="c-lbl">WhatsApp</span><span class="c-val">+54 9 11 6658-8088</span></div>
+              </a>
+              <a href="https://linkedin.com/in/alondra-peralta" target="_blank" class="c-item">
+                <span class="c-ico c-ico-txt">in</span><div><span class="c-lbl">LinkedIn</span><span class="c-val">linkedin.com/in/alondra-peralta</span></div>
+              </a>
+              <a href="https://github.com/alonesteservian-cell" target="_blank" class="c-item">
+                <span class="c-ico c-ico-txt">gh</span><div><span class="c-lbl">GitHub</span><span class="c-val">github.com/alonesteservian-cell</span></div>
+              </a>
+              <a href="https://meet.google.com/landing" target="_blank" class="c-item">
+                <span class="c-ico c-ico-txt">▶</span><div><span class="c-lbl">Google Meet</span><span class="c-val">meet.google.com/landing</span></div>
+              </a>
+              <a href="https://discord.com/users/alondra3571" target="_blank" class="c-item">
+                <span class="c-ico c-ico-dc">dc</span><div><span class="c-lbl">Discord</span><span class="c-val">alondra3571</span></div>
+              </a>
+              </div>
+              <a href="img/CV.png" download="CV_AlondraPeralta.png" class="btn btn-primary reveal" style="display:inline-block">descargar CV ↓</a>
+            </div>
+            <p class="contacto-nota reveal">Respondo consultas en menos de 24 h.</p>
+          </div>
+        </div>
+        <span class="deco-num" aria-hidden="true">06</span>
+        <footer class="slide-footer"><span class="footer-copy">© 2026 Alondra Peralta · Portfolio</span></footer>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="hint" id="hint">← usa las flechas o deslizá →</div>
+  <script src="app.js"></script>
+</body>
+</html>

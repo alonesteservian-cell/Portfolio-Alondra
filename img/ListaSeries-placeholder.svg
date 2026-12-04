@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 920" role="img" aria-label="Vista previa de Mi Lista de Series, checklist de reseñas">
+  <defs>
+    <filter id="sombra" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#241533" flood-opacity="0.07"/>
+    </filter>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .verde { fill: #6425d0; }
+      .verde-claro { fill: #7c3aed; }
+      .texto { fill: #241533; }
+      .suave { fill: #6b5a86; }
+      .linea { stroke: #ddd0f2; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- fondo -->
+  <rect width="1920" height="920" fill="#faf7ff"/>
+
+  <!-- sidebar -->
+  <rect width="340" height="920" fill="#efe7fb"/>
+  <line x1="340" y1="0" x2="340" y2="920" stroke="#ddd0f2"/>
+
+  <!-- encabezado sidebar -->
+  <text x="24" y="52" class="serif verde" font-size="22">Nueva Serie</text>
+  <text x="218" y="54" class="sans verde" font-size="32" font-weight="300">+</text>
+  <rect x="254" y="28" width="66" height="28" rx="6" fill="#fbe9f6"/>
+  <text x="287" y="46" text-anchor="middle" class="sans" font-size="9" letter-spacing="1" fill="#a53c86">SALIR</text>
+
+  <!-- formulario -->
+  <text x="24" y="92" class="sans suave" font-size="9" letter-spacing="1">TÍTULO</text>
+  <rect x="24" y="102" width="292" height="40" rx="6" fill="#f7f2ff" stroke="#ddd0f2"/>
+  <text x="38" y="127" class="sans" font-size="11" fill="#9d8fb5">Nombre de la serie...</text>
+
+  <text x="24" y="166" class="sans suave" font-size="9" letter-spacing="1">SINOPSIS</text>
+  <rect x="24" y="176" width="292" height="72" rx="6" fill="#f7f2ff" stroke="#ddd0f2"/>
+  <text x="38" y="201" class="sans" font-size="11" fill="#9d8fb5">Breve sinopsis...</text>
+
+  <text x="24" y="272" class="sans suave" font-size="9" letter-spacing="1">RESEÑA</text>
+  <rect x="24" y="282" width="292" height="92" rx="6" fill="#f7f2ff" stroke="#ddd0f2"/>
+  <text x="38" y="307" class="sans" font-size="11" fill="#9d8fb5">Tu opinión...</text>
+
+  <rect x="24" y="396" width="292" height="42" rx="6" fill="#7c3aed"/>
+  <text x="170" y="422" text-anchor="middle" class="sans" font-size="11" letter-spacing="1" fill="#ffffff">GUARDAR</text>
+
+  <!-- título principal -->
+  <rect x="352" y="38" width="22" height="18" rx="3" fill="none" stroke="#6425d0" stroke-width="2"/>
+  <line x1="356" y1="44" x2="370" y2="44" stroke="#6425d0" stroke-width="2"/>
+  <line x1="356" y1="49" x2="366" y2="49" stroke="#6425d0" stroke-width="2"/>
+  <text x="388" y="62" class="serif verde" font-size="28">Mi Lista de Series</text>
+  <line x1="388" y1="86" x2="1896" y2="86" class="linea"/>
+
+  <!-- tarjeta 1 -->
+  <g filter="url(#sombra)">
+    <rect x="388" y="112" width="270" height="350" rx="8" fill="#ffffff" stroke="#e6ddf6"/>
+    <rect x="388" y="112" width="270" height="4" rx="2" fill="#7c3aed"/>
+  </g>
+  <rect x="404" y="132" width="62" height="20" rx="10" fill="#f1eafe"/>
+  <text x="435" y="146" text-anchor="middle" class="sans verde-claro" font-size="8" letter-spacing="0.5">SERIE</text>
+  <text x="404" y="180" class="serif texto" font-size="18">Hanako-kun</text>
+  <text x="404" y="206" class="sans suave" font-size="8" letter-spacing="1">SINOPSIS</text>
+  <text x="404" y="224" class="sans" font-size="10.5" fill="#4a3a63">Trata sobre un espectro que,</text>
+  <text x="404" y="240" class="sans" font-size="10.5" fill="#4a3a63">junto a su compañera Yashiro</text>
+  <text x="404" y="256" class="sans" font-size="10.5" fill="#4a3a63">Nene, resuelve misterios...</text>
+  <text x="404" y="286" class="sans suave" font-size="8" letter-spacing="1">RESEÑA</text>
+  <text x="404" y="304" class="sans" font-size="10.5" fill="#4a3a63">Me gustó mucho, muy bien hecha</text>
+  <text x="404" y="320" class="sans" font-size="10.5" fill="#4a3a63">la obra y espero que la creadora</text>
+  <text x="404" y="336" class="sans" font-size="10.5" fill="#4a3a63">siga sacando material.</text>
+  <rect x="404" y="404" width="110" height="30" rx="6" fill="#fbe9f6"/>
+  <text x="459" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#a53c86">ELIMINAR</text>
+  <rect x="524" y="404" width="110" height="30" rx="6" fill="#e9def8"/>
+  <text x="579" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#6425d0">EDITAR</text>
+
+  <!-- tarjeta 2 -->
+  <g filter="url(#sombra)">
+    <rect x="688" y="112" width="270" height="350" rx="8" fill="#ffffff" stroke="#e6ddf6"/>
+    <rect x="688" y="112" width="270" height="4" rx="2" fill="#7c3aed"/>
+  </g>
+  <rect x="704" y="132" width="62" height="20" rx="10" fill="#f1eafe"/>
+  <text x="735" y="146" text-anchor="middle" class="sans verde-claro" font-size="8" letter-spacing="0.5">SERIE</text>
+  <text x="704" y="180" class="serif texto" font-size="18">Charli</text>
+  <text x="704" y="206" class="sans suave" font-size="8" letter-spacing="1">SINOPSIS</text>
+  <text x="704" y="224" class="sans" font-size="10.5" fill="#4a3a63">Terror</text>
+  <text x="704" y="286" class="sans suave" font-size="8" letter-spacing="1">RESEÑA</text>
+  <text x="704" y="304" class="sans" font-size="10.5" fill="#4a3a63">La mejor</text>
+  <rect x="704" y="404" width="110" height="30" rx="6" fill="#fbe9f6"/>
+  <text x="759" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#a53c86">ELIMINAR</text>
+  <rect x="824" y="404" width="110" height="30" rx="6" fill="#e9def8"/>
+  <text x="879" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#6425d0">EDITAR</text>
+
+  <!-- tarjeta 3 -->
+  <g filter="url(#sombra)">
+    <rect x="988" y="112" width="270" height="350" rx="8" fill="#ffffff" stroke="#e6ddf6"/>
+    <rect x="988" y="112" width="270" height="4" rx="2" fill="#7c3aed"/>
+  </g>
+  <rect x="1004" y="132" width="62" height="20" rx="10" fill="#f1eafe"/>
+  <text x="1035" y="146" text-anchor="middle" class="sans verde-claro" font-size="8" letter-spacing="0.5">SERIE</text>
+  <text x="1004" y="180" class="serif texto" font-size="18">Dune: Parte 2</text>
+  <text x="1004" y="206" class="sans suave" font-size="8" letter-spacing="1">SINOPSIS</text>
+  <text x="1004" y="224" class="sans" font-size="10.5" fill="#4a3a63">Paul Atreides se une a los</text>
+  <text x="1004" y="240" class="sans" font-size="10.5" fill="#4a3a63">Fremen para vengar a su</text>
+  <text x="1004" y="256" class="sans" font-size="10.5" fill="#4a3a63">familia y evitar un futuro...</text>
+  <text x="1004" y="286" class="sans suave" font-size="8" letter-spacing="1">RESEÑA</text>
+  <text x="1004" y="304" class="sans" font-size="10.5" fill="#4a3a63">Visualmente impresionante y</text>
+  <text x="1004" y="320" class="sans" font-size="10.5" fill="#4a3a63">con una banda sonora enorme.</text>
+  <rect x="1004" y="404" width="110" height="30" rx="6" fill="#fbe9f6"/>
+  <text x="1059" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#a53c86">ELIMINAR</text>
+  <rect x="1124" y="404" width="110" height="30" rx="6" fill="#e9def8"/>
+  <text x="1179" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#6425d0">EDITAR</text>
+
+  <!-- tarjeta 4 -->
+  <g filter="url(#sombra)">
+    <rect x="1288" y="112" width="270" height="350" rx="8" fill="#ffffff" stroke="#e6ddf6"/>
+    <rect x="1288" y="112" width="270" height="4" rx="2" fill="#7c3aed"/>
+  </g>
+  <rect x="1304" y="132" width="62" height="20" rx="10" fill="#f1eafe"/>
+  <text x="1335" y="146" text-anchor="middle" class="sans verde-claro" font-size="8" letter-spacing="0.5">SERIE</text>
+  <text x="1304" y="180" class="serif texto" font-size="18">Oppenheimer</text>
+  <text x="1304" y="206" class="sans suave" font-size="8" letter-spacing="1">SINOPSIS</text>
+  <text x="1304" y="224" class="sans" font-size="10.5" fill="#4a3a63">La historia del físico que</text>
+  <text x="1304" y="240" class="sans" font-size="10.5" fill="#4a3a63">dirigió el desarrollo de la</text>
+  <text x="1304" y="256" class="sans" font-size="10.5" fill="#4a3a63">primera bomba atómica.</text>
+  <text x="1304" y="286" class="sans suave" font-size="8" letter-spacing="1">RESEÑA</text>
+  <text x="1304" y="304" class="sans" font-size="10.5" fill="#4a3a63">Excelente actuación y un</text>
+  <text x="1304" y="320" class="sans" font-size="10.5" fill="#4a3a63">ritmo que te mantiene atento.</text>
+  <rect x="1304" y="404" width="110" height="30" rx="6" fill="#fbe9f6"/>
+  <text x="1359" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#a53c86">ELIMINAR</text>
+  <rect x="1424" y="404" width="110" height="30" rx="6" fill="#e9def8"/>
+  <text x="1479" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#6425d0">EDITAR</text>
+
+  <!-- tarjeta 5 -->
+  <g filter="url(#sombra)">
+    <rect x="1588" y="112" width="270" height="350" rx="8" fill="#ffffff" stroke="#e6ddf6"/>
+    <rect x="1588" y="112" width="270" height="4" rx="2" fill="#7c3aed"/>
+  </g>
+  <rect x="1604" y="132" width="62" height="20" rx="10" fill="#f1eafe"/>
+  <text x="1635" y="146" text-anchor="middle" class="sans verde-claro" font-size="8" letter-spacing="0.5">SERIE</text>
+  <text x="1604" y="180" class="serif texto" font-size="18">Barbie</text>
+  <text x="1604" y="206" class="sans suave" font-size="8" letter-spacing="1">SINOPSIS</text>
+  <text x="1604" y="224" class="sans" font-size="10.5" fill="#4a3a63">Barbie vive en Barbieland,</text>
+  <text x="1604" y="240" class="sans" font-size="10.5" fill="#4a3a63">un mundo perfecto, hasta</text>
+  <text x="1604" y="256" class="sans" font-size="10.5" fill="#4a3a63">que algo empieza a cambiar.</text>
+  <text x="1604" y="286" class="sans suave" font-size="8" letter-spacing="1">RESEÑA</text>
+  <text x="1604" y="304" class="sans" font-size="10.5" fill="#4a3a63">Divertida, colorida y con</text>
+  <text x="1604" y="320" class="sans" font-size="10.5" fill="#4a3a63">una crítica muy interesante.</text>
+  <rect x="1604" y="404" width="110" height="30" rx="6" fill="#fbe9f6"/>
+  <text x="1659" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#a53c86">ELIMINAR</text>
+  <rect x="1724" y="404" width="110" height="30" rx="6" fill="#e9def8"/>
+  <text x="1779" y="423" text-anchor="middle" class="sans" font-size="9" letter-spacing="0.5" fill="#6425d0">EDITAR</text>
+</svg>
